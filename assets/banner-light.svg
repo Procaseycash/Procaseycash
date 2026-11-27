@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kazeem Olanipekun, 4L9: engineer since 2012, Acting CTO, Sabi, founder">
+  <rect width="1200" height="300" rx="16" fill="#f6f3ec"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#d3ccbc"/>
+  <circle cx="34" cy="30" r="6" fill="#d3ccbc"/><circle cx="56" cy="30" r="6" fill="#d3ccbc"/><circle cx="78" cy="30" r="6" fill="#d3ccbc"/>
+  <text x="1170" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#6b665b">4l9.me</text>
+  <g transform="translate(48 68) scale(2.6666666666666665)" fill="none" stroke="#8a5800" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3l4.5 6L12 7.5 15.5 9 20 3l-.8 10.2L12 21l-7.2-7.8z"/><path d="M9 14.5l3 2.5 3-2.5"/><circle cx="15" cy="11.6" r="1.1" fill="#8a5800" stroke="none"/></g>
+  <text x="130" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="44" font-weight="600" letter-spacing="3" fill="#17150f">4L9</text>
+  <text x="48" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#17150f">Kazeem Olanipekun</text>
+  <text x="48" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#48443b">Engineer since 2012 · Acting CTO, Sabi · Founder · Lagos</text>
+  <text x="48" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve"><tspan fill="#1f6b2c">visitor@4l9</tspan><tspan fill="#48443b">:~$ </tspan><tspan fill="#17150f">ps </tspan><tspan fill="#8a5800" dx="8">sabi  vent  avaye  avon  hedgewears  livechatta  flai  forge  vazuta</tspan></text>
+</svg>
