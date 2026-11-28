@@ -66,7 +66,7 @@ visitor@4l9:~$ ls songs/
 
 I also write songs as a hobby: the lyrics are mine, the voices are AI. **[Listen with synced lyrics → 4l9.me/songs](https://4l9.me/songs)**
 
-[Sometimes](https://4l9.me/songs/sometimes) · [Ghetto](https://4l9.me/songs/ghetto) · [Why these feelings](https://4l9.me/songs/why-these-feelings) · [Outa Sister](https://4l9.me/songs/outa-sister) · [The Painful Race](https://4l9.me/songs/the-painful-race) · [What a World](https://4l9.me/songs/what-a-world) · [Money Launderer](https://4l9.me/songs/money-launderer) · [The Road of Pain](https://4l9.me/songs/the-road-of-pain) · [Restless](https://4l9.me/songs/restless) · [Forgotten Love](https://4l9.me/songs/forgotten-love) · [Priceless Mama](https://4l9.me/songs/priceless-mama) · [Deity of my days](https://4l9.me/songs/deity-of-my-days) · [Bliss of hope](https://4l9.me/songs/bliss-of-hope) · [Break Up](https://4l9.me/songs/break-up)
+[What a World](https://4l9.me/songs/what-a-world) · [Money Launderer](https://4l9.me/songs/money-launderer) · [Outa Sister](https://4l9.me/songs/outa-sister) · [Why these feelings](https://4l9.me/songs/why-these-feelings) · [The Painful Race](https://4l9.me/songs/the-painful-race) · [The Road of Pain](https://4l9.me/songs/the-road-of-pain) · [Sometimes](https://4l9.me/songs/sometimes) · [Forgotten Love](https://4l9.me/songs/forgotten-love) · [Priceless Mama](https://4l9.me/songs/priceless-mama) · [Ghetto](https://4l9.me/songs/ghetto) · [Restless](https://4l9.me/songs/restless) · [Deity of my days](https://4l9.me/songs/deity-of-my-days) · [Bliss of hope](https://4l9.me/songs/bliss-of-hope) · [Break Up](https://4l9.me/songs/break-up)
 
 ```console
 visitor@4l9:~$ stack
@@ -78,6 +78,6 @@ visitor@4l9:~$ stack
 visitor@4l9:~$ contact
 ```
 
-[4l9.me](https://4l9.me) · [x04@4l9.me](mailto:x04@4l9.me) · [LinkedIn](https://linkedin.com/in/kazeem-olanipekun-66a433a0) · [CV](https://4l9.me/#terminal) (type `cv pdf`)
+[4l9.me](https://4l9.me) · [x04@4l9.me](mailto:x04@4l9.me) · [LinkedIn](https://linkedin.com/in/kazeem-olanipekun-66a433a0) · [CV](https://4l9.me/terminal) (type `cv pdf`)
 
 <sub>Also known as `4L9`, `silentwolf`, `procaseycash`, `wolfave`. Same wolf, different packs.</sub>
