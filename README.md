@@ -26,25 +26,25 @@ visitor@4l9:~$ ps
 |---|---|---|---|---|
 | **[Sabi](https://sabi.am)** | [sabi.am](https://sabi.am) | Cloud bill down from $30K to $2.8K a month, with better uptime. | Acting CTO · 2023 → now | 🟢 live |
 
-**Companies I founded**: I co-founded these with partners who share one goal: making Africa stand out. We're open to funding and partnerships.
+**Companies I founded**: I co-founded these with partners who share one goal: making Africa stand out. Avon Africa is live; Vent (relaunching), Avaye (beta) and Hedge Wears (awaiting production) are 90% ready and go live in Q1 2027. We're open to funding and partnerships.
 
-| Project | Domain | What it is | Role | Status | Ask |
+| Project | Domain | What it is | Role | Status | Pitch |
 |---|---|---|---|---|---|
-| **[Vent](https://getvent.app)** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Founder & CTO · with a co-founder | 🟢 live | Raising from $500K |
-| **[Avaye](https://avaye.africa)** | [avaye.africa](https://avaye.africa) | Homes in Africa, with escrow on every payment. | Founder & CTO · with co-founders and partners | 🟢 live | Raising from $500K |
-| **[Avon Africa](https://avon.africa)** | [avon.africa](https://avon.africa) | I back African builders, not just build. | Founder · with partners | 🟢 live | Raising from $500K |
-| **[Hedge Wears](https://hedgewears.com)** | [hedgewears.com](https://hedgewears.com) | Style beyond seasons. | Founder · with partners | 🟢 live | Raising from $500K |
+| **[Vent](https://getvent.app)** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Founder & CTO · with a co-founder | 🔄 relaunching · 90% ready | [Pitch →](https://4l9.me/invest/vent) |
+| **[Avaye](https://avaye.africa)** | [avaye.africa](https://avaye.africa) | Homes in Africa, with escrow on every payment. | Founder & CTO · with co-founders and partners | 🟡 beta · 90% ready | [Pitch →](https://4l9.me/invest/avaye) |
+| **[Avon Africa](https://avon.africa)** | [avon.africa](https://avon.africa) | I back African builders, not just build. | Founder · with partners | 🟢 live | [Pitch →](https://4l9.me/invest/avon) |
+| **[Hedge Wears](https://hedgewears.com)** | [hedgewears.com](https://hedgewears.com) | Style beyond seasons. | Founder · with partners | ⏳ awaiting production · 90% ready | [Pitch →](https://4l9.me/invest/hedgewears) |
 
 **Solo builds**: Built by me alone. LiveChatta and flai are in beta. Forge and Vazuta are paused: unfinished, and I'll pick them up again. Open to funding or acquisition.
 
-| Project | Domain | What it is | Role | Status | Ask |
+| Project | Domain | What it is | Role | Status | Pitch |
 |---|---|---|---|---|---|
-| **[LiveChatta](https://livechatta.com)** | [livechatta.com](https://livechatta.com) | One link for every kind of conversation. | Solo founder | 🟡 beta | Raising $500K |
-| **[flai](https://flai.build)** | [flai.build](https://flai.build) | Skip the server. Ship the product. | Solo founder | 🟡 beta | Raising $500K |
-| **[Forge](https://goforge.build)** | [goforge.build](https://goforge.build) | A dedicated AI engineer for every repository. | Solo founder | ⏸️ paused | Open to funding or acquisition |
-| **[Vazuta](https://vazuta.com)** | [vazuta.com](https://vazuta.com) | The cloud layer Africa has been missing. | Solo founder | ⏸️ paused | Open to funding or acquisition |
+| **[LiveChatta](https://livechatta.com)** | [livechatta.com](https://livechatta.com) | One link for every kind of conversation. | Solo founder | 🟡 beta | [Pitch →](https://4l9.me/invest/livechatta) |
+| **[flai](https://flai.build)** | [flai.build](https://flai.build) | Skip the server. Ship the product. | Solo founder | 🟡 beta | [Pitch →](https://4l9.me/invest/flai) |
+| **[Forge](https://goforge.build)** | [goforge.build](https://goforge.build) | A dedicated AI engineer for every repository. | Solo founder | ⏸️ paused | [Pitch →](https://4l9.me/invest/forge) |
+| **[Vazuta](https://vazuta.com)** | [vazuta.com](https://vazuta.com) | The cloud layer Africa has been missing. | Solo founder | ⏸️ paused | [Pitch →](https://4l9.me/invest/vazuta) |
 
-**Open to investment → [4l9.me/invest](https://4l9.me/invest)**: a pitch for every company and product, with the ask and who to talk to.
+**Open to investment → [4l9.me/invest](https://4l9.me/invest)**: a pitch for every company and product, and who to talk to.
 
 <sub>Everything here is still in the works: building, shipping and launching.</sub>
 
