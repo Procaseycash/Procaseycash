@@ -35,7 +35,7 @@ visitor@4l9:~$ ps
 | **[Avon Africa](https://avon.africa)** | I back African builders, not just build. | 🟢 live | [Pitch →](https://4l9.me/invest/avon) |
 | **[Hedge Wears](https://hedgewears.com)** | Style beyond seasons. | ⏳ awaiting production · 90% ready | [Pitch →](https://4l9.me/invest/hedgewears) |
 
-**Solo builds**: Built by me alone. LiveChatta and flai are in beta testing, with early users helping us get to launch. Forge and Vazuta are paused: unfinished, and I'll pick them up again. Open to funding or acquisition.
+**Solo builds**: Built by me alone. LiveChatta and flai are in beta testing, with early users helping us get to launch. Forge and Vazuta are paused: unfinished, and I'll pick them up again. All four are open to funding or acquisition.
 
 | Project | What it is | Status | Pitch |
 |---|---|---|---|
