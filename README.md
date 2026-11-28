@@ -26,11 +26,11 @@ visitor@4l9:~$ ps
 |---|---|---|---|---|
 | **Sabi** | [sabi.am](https://sabi.am) | Cloud bill down from $30K to $2.8K a month, with better uptime. | Acting CTO · 2023 → now | 🟢 live |
 
-**Companies I founded**: I founded each of these and build them with co-founders and partners. At Vent I'm also the majority shareholder.
+**Companies I founded**: I founded each of these and build them with co-founders and partners.
 
 | Project | Domain | What it is | Role | Status |
 |---|---|---|---|---|
-| **Vent** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Founder & CTO · majority owner, with a co-founder | 🟢 live |
+| **Vent** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Founder & CTO · with a co-founder | 🟢 live |
 | **Avaye** | [avaye.africa](https://avaye.africa) | Homes in Africa, with escrow on every payment. | Founder & CTO · with co-founders and partners | 🟢 live |
 | **Avon Africa** | [avon.africa](https://avon.africa) | I back African builders, not just build. | Founder · with partners | 🟢 live |
 | **Hedge Wears** | [hedgewears.com](https://hedgewears.com) | Style beyond seasons. | Founder · with partners | 🟢 live |
