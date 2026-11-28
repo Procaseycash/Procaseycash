@@ -24,25 +24,25 @@ visitor@4l9:~$ ps
 
 | Project | Domain | What it is | Role | Status |
 |---|---|---|---|---|
-| **Sabi** | [sabi.am](https://sabi.am) | Cloud bill down from $30K to $2.8K a month, with better uptime. | Acting CTO · 2023 → now | 🟢 live |
+| **[Sabi](https://sabi.am)** | [sabi.am](https://sabi.am) | Cloud bill down from $30K to $2.8K a month, with better uptime. | Acting CTO · 2023 → now | 🟢 live |
 
 **Companies I founded**: I co-founded these with partners who share one goal: making Africa stand out. We're open to funding and partnerships.
 
 | Project | Domain | What it is | Role | Status |
 |---|---|---|---|---|
-| **Vent** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Founder & CTO · with a co-founder | 🟢 live |
-| **Avaye** | [avaye.africa](https://avaye.africa) | Homes in Africa, with escrow on every payment. | Founder & CTO · with co-founders and partners | 🟢 live |
-| **Avon Africa** | [avon.africa](https://avon.africa) | I back African builders, not just build. | Founder · with partners | 🟢 live |
-| **Hedge Wears** | [hedgewears.com](https://hedgewears.com) | Style beyond seasons. | Founder · with partners | 🟢 live |
+| **[Vent](https://getvent.app)** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Founder & CTO · with a co-founder | 🟢 live |
+| **[Avaye](https://avaye.africa)** | [avaye.africa](https://avaye.africa) | Homes in Africa, with escrow on every payment. | Founder & CTO · with co-founders and partners | 🟢 live |
+| **[Avon Africa](https://avon.africa)** | [avon.africa](https://avon.africa) | I back African builders, not just build. | Founder · with partners | 🟢 live |
+| **[Hedge Wears](https://hedgewears.com)** | [hedgewears.com](https://hedgewears.com) | Style beyond seasons. | Founder · with partners | 🟢 live |
 
-**Solo builds**: Built by me alone. LiveChatta and flai are in beta. Forge and Vazuta are paused: unfinished, and I'll pick them up again.
+**Solo builds**: Built by me alone. LiveChatta and flai are in beta. Forge and Vazuta are paused: unfinished, and I'll pick them up again. Open to funding or acquisition.
 
 | Project | Domain | What it is | Role | Status |
 |---|---|---|---|---|
-| **LiveChatta** | [livechatta.com](https://livechatta.com) | One link for every kind of conversation. | Solo founder | 🟡 beta |
-| **flai** | [flai.build](https://flai.build) | Skip the server. Ship the product. | Solo founder | 🟡 beta |
-| **Forge** | [goforge.build](https://goforge.build) | A dedicated AI engineer for every repository. | Solo founder | ⏸️ paused |
-| **Vazuta** | [vazuta.com](https://vazuta.com) | The cloud layer Africa has been missing. | Solo founder | ⏸️ paused |
+| **[LiveChatta](https://livechatta.com)** | [livechatta.com](https://livechatta.com) | One link for every kind of conversation. | Solo founder | 🟡 beta |
+| **[flai](https://flai.build)** | [flai.build](https://flai.build) | Skip the server. Ship the product. | Solo founder | 🟡 beta |
+| **[Forge](https://goforge.build)** | [goforge.build](https://goforge.build) | A dedicated AI engineer for every repository. | Solo founder | ⏸️ paused |
+| **[Vazuta](https://vazuta.com)** | [vazuta.com](https://vazuta.com) | The cloud layer Africa has been missing. | Solo founder | ⏸️ paused |
 
 <sub>Everything here is still in the works: building, shipping and launching.</sub>
 
