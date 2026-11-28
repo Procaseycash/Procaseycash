@@ -11,7 +11,7 @@ visitor@4l9:~$ whoami
 ```
 
 I'm **Kazeem Olanipekun**, *Fola* to friends, *4L9* online. I've been writing software since 2012.
-I lead engineering as **Acting CTO at Sabi**, and I start and build companies of my own.
+I lead engineering as **Acting CTO at Sabi**. I also founded companies with co-founders and partners (Vent, Avaye, Avon Africa, Hedge Wears), and I build products solo (LiveChatta, flai, Forge, Vazuta).
 My work spans backend, infrastructure, cross-platform apps, IT and product. Payments, cloud platforms and AI engineering, built in Lagos for everywhere.
 
 **→ The full story lives at [4l9.me](https://4l9.me)**: a terminal you can type into, a radio that tunes through the years, and my songs.
@@ -20,17 +20,31 @@ My work spans backend, infrastructure, cross-platform apps, IT and product. Paym
 visitor@4l9:~$ ps
 ```
 
-| Project | Domain | What it is | Role |
-|---|---|---|---|
-| **Sabi** | [sabi.am](https://sabi.am) | Cloud bill down from $30K to $2.8K a month, with better uptime. | Acting CTO · 2023 → now |
-| **Vent** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Co-founder & CTO |
-| **Avaye** | [avaye.africa](https://avaye.africa) | Homes in Africa, with escrow on every payment. | Co-founder & CTO |
-| **Avon Africa** | [avon.africa](https://avon.africa) | I back African builders, not just build. | Co-founder · investment partner |
-| **Hedge Wears** | [hedgewears.com](https://hedgewears.com) | Style beyond seasons. | Founder |
-| **LiveChatta** | [livechatta.com](https://livechatta.com) | One link for every kind of conversation. | Founder · _beta_ |
-| **flai** | [flai.build](https://flai.build) | Skip the server. Ship the product. | Founder |
-| **Forge** | [goforge.build](https://goforge.build) | A dedicated AI engineer for every repository. | Founder · _beta_ |
-| **Vazuta** | [vazuta.com](https://vazuta.com) | The cloud layer Africa has been missing. | Founder · _beta_ |
+**Where I work**: I lead Engineering, IT and Infrastructure at Sabi as acting CTO.
+
+| Project | Domain | What it is | Role | Status |
+|---|---|---|---|---|
+| **Sabi** | [sabi.am](https://sabi.am) | Cloud bill down from $30K to $2.8K a month, with better uptime. | Acting CTO · 2023 → now | 🟢 live |
+
+**Companies I founded**: I founded each of these and build them with co-founders and partners. At Vent I'm also the majority shareholder.
+
+| Project | Domain | What it is | Role | Status |
+|---|---|---|---|---|
+| **Vent** | [getvent.app](https://getvent.app) | A social app where creators get paid. | Founder & CTO · majority owner, with a co-founder | 🟢 live |
+| **Avaye** | [avaye.africa](https://avaye.africa) | Homes in Africa, with escrow on every payment. | Founder & CTO · with co-founders and partners | 🟢 live |
+| **Avon Africa** | [avon.africa](https://avon.africa) | I back African builders, not just build. | Founder · with partners | 🟢 live |
+| **Hedge Wears** | [hedgewears.com](https://hedgewears.com) | Style beyond seasons. | Founder · with partners | 🟢 live |
+
+**Solo builds**: Built by me alone. LiveChatta and flai are in beta. Forge and Vazuta are paused: unfinished, and I'll pick them up again.
+
+| Project | Domain | What it is | Role | Status |
+|---|---|---|---|---|
+| **LiveChatta** | [livechatta.com](https://livechatta.com) | One link for every kind of conversation. | Solo founder | 🟡 beta |
+| **flai** | [flai.build](https://flai.build) | Skip the server. Ship the product. | Solo founder | 🟡 beta |
+| **Forge** | [goforge.build](https://goforge.build) | A dedicated AI engineer for every repository. | Solo founder | ⏸️ paused |
+| **Vazuta** | [vazuta.com](https://vazuta.com) | The cloud layer Africa has been missing. | Solo founder | ⏸️ paused |
+
+<sub>Everything here is still in the works: building, shipping and launching.</sub>
 
 ```console
 visitor@4l9:~$ cat impact.txt
