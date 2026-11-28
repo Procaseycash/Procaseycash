@@ -26,7 +26,7 @@ visitor@4l9:~$ ps
 |---|---|---|---|---|
 | **Sabi** | [sabi.am](https://sabi.am) | Cloud bill down from $30K to $2.8K a month, with better uptime. | Acting CTO · 2023 → now | 🟢 live |
 
-**Companies I founded**: I founded each of these and build them with co-founders and partners.
+**Companies I founded**: I co-founded these with partners who share one goal: making Africa stand out. We're open to funding and partnerships.
 
 | Project | Domain | What it is | Role | Status |
 |---|---|---|---|---|
